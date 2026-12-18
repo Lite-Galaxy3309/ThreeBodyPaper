@@ -1,0 +1,15 @@
+name: ThreeBodyPaper
+version: 1.0.0
+main: com.minecwork.threebody.ThreeBodyPlugin
+api-version: '1.20'
+author: minecwork
+description: 2D three-body gravity simulation rendered with particles.
+commands:
+  threebody:
+    description: Start, stop, or manage your 2D three-body simulation.
+    usage: /threebody <figure8|random|stop|status>
+    aliases: [tb]
+permissions:
+  threebody.use:
+    description: Allows use of the three-body simulation.
+    default: true
